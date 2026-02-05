@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>Valorant 报名申请</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Valorant VCTCN 报名申请</h1>
+    <h2>欢迎加入我们的Valorant比赛!拯救CN赛区就靠你了!</h2>
+  </header>
+
+  <div class="page-bg">
+    <div class="agent left"></div>
+
+    <main>
+      <form id="signupForm">
+        <label for="name">姓名:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="age">年龄:</label>
+        <input type="number" id="age" name="age" min="0" max="100" required>
+
+        <label for="marriage">婚姻状况:</label>
+        <select id="marriage" name="marriage" required>
+          <option value="">请选择</option>
+          <option value="单身">单身</option>
+          <option value="已婚">已婚</option>
+          <option value="离异">离异</option>
+        </select>
+
+        <label for="team">喜欢的战队(3字母)</label>
+        <input type="text" id="team" name="team" placeholder="例如: EDG" maxlength="3" autocomplete="off" required>
+
+        <label for="email">电子邮件:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="rank">当前段位:</label>
+        <select id="rank" name="rank" required>
+          <option value="">请选择</option>
+          <option value="黑铁">黑铁</option>
+          <option value="青铜">青铜</option>
+          <option value="白银">白银</option>
+          <option value="黄金">黄金</option>
+          <option value="铂金">铂金</option>
+          <option value="钻石">钻石</option>
+          <option value="超凡">超凡</option>
+          <option value="神话">神话</option>
+          <option value="赋能">赋能</option>
+        </select>
+
+        <label for="experience">游戏经验 (年):</label>
+        <input type="number" id="experience" name="experience" min="0" required>
+
+        <button id="submitBtn" type="submit">提交申请</button>
+      </form>
+    </main>
+
+    <div class="agent right"></div>
+  </div>
+
+  <footer>
+    <p>&copy; 2024 Valorant 报名系统</p>
+  </footer>
+
+  <div id="toast" style="display:none;"></div>
+  <script src="main.js"></script>
+</body>
+</html>
